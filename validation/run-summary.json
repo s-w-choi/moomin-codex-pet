@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "run_dir": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin",
+  "spritesheet": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/final-clean/spritesheet.webp",
+  "validation": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/final-clean/validation.json",
+  "contact_sheet": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/qa-clean/contact-sheet.png",
+  "review": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/qa-clean/review.json",
+  "package": "/Users/sungwon/repos/moomin-codex-pet/codex/pets/moomin"
+}

@@ -1,0 +1,962 @@
+{
+  "ok": true,
+  "frames_root": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean",
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/idle/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13294,
+          "bbox": [
+            32,
+            5,
+            160,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 72
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/idle/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12994,
+          "bbox": [
+            35,
+            5,
+            157,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 65
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/idle/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13293,
+          "bbox": [
+            34,
+            5,
+            158,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 66
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/idle/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13249,
+          "bbox": [
+            30,
+            5,
+            162,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 69
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/idle/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13412,
+          "bbox": [
+            31,
+            5,
+            160,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 64
+        },
+        {
+          "index": 5,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/idle/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13360,
+          "bbox": [
+            31,
+            5,
+            161,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 61
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14091,
+          "bbox": [
+            23,
+            5,
+            168,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 83
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14368,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 79
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14282,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 102
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14363,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 88
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14048,
+          "bbox": [
+            18,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 87
+        },
+        {
+          "index": 5,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14606,
+          "bbox": [
+            16,
+            5,
+            176,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 121
+        },
+        {
+          "index": 6,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13895,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 111
+        },
+        {
+          "index": 7,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-right/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14009,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 108
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14117,
+          "bbox": [
+            19,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 111
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14689,
+          "bbox": [
+            12,
+            5,
+            179,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 95
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14114,
+          "bbox": [
+            18,
+            5,
+            174,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 100
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13792,
+          "bbox": [
+            22,
+            5,
+            170,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 103
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15861,
+          "bbox": [
+            14,
+            5,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 118
+        },
+        {
+          "index": 5,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14235,
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 103
+        },
+        {
+          "index": 6,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13537,
+          "bbox": [
+            20,
+            5,
+            172,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 94
+        },
+        {
+          "index": 7,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running-left/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13835,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 92
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waving/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13394,
+          "bbox": [
+            30,
+            5,
+            161,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 51
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waving/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13581,
+          "bbox": [
+            26,
+            5,
+            165,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 33
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waving/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13691,
+          "bbox": [
+            33,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 43
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waving/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13257,
+          "bbox": [
+            31,
+            5,
+            161,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 42
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/jumping/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15149,
+          "bbox": [
+            5,
+            18,
+            187,
+            190
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 96
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/jumping/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14821,
+          "bbox": [
+            19,
+            5,
+            173,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 75
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/jumping/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15093,
+          "bbox": [
+            21,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 83
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/jumping/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13299,
+          "bbox": [
+            28,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 68
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/jumping/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14486,
+          "bbox": [
+            20,
+            5,
+            171,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 75
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14838,
+          "bbox": [
+            26,
+            5,
+            165,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 74
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 17488,
+          "bbox": [
+            15,
+            5,
+            177,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 107
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15059,
+          "bbox": [
+            25,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 100
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15345,
+          "bbox": [
+            26,
+            5,
+            165,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 81
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 20089,
+          "bbox": [
+            6,
+            5,
+            185,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 101
+        },
+        {
+          "index": 5,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16345,
+          "bbox": [
+            25,
+            5,
+            167,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 91
+        },
+        {
+          "index": 6,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 18374,
+          "bbox": [
+            17,
+            5,
+            175,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 95
+        },
+        {
+          "index": 7,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/failed/07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 21158,
+          "bbox": [
+            6,
+            5,
+            185,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 105
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waiting/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12758,
+          "bbox": [
+            33,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 78
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waiting/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12871,
+          "bbox": [
+            34,
+            5,
+            157,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 52
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waiting/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12987,
+          "bbox": [
+            34,
+            5,
+            157,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 56
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waiting/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12997,
+          "bbox": [
+            33,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 60
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waiting/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12638,
+          "bbox": [
+            33,
+            5,
+            158,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 68
+        },
+        {
+          "index": 5,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/waiting/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12756,
+          "bbox": [
+            33,
+            5,
+            158,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 60
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13598,
+          "bbox": [
+            32,
+            5,
+            159,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 60
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13268,
+          "bbox": [
+            43,
+            5,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 51
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13083,
+          "bbox": [
+            35,
+            5,
+            157,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 58
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13022,
+          "bbox": [
+            37,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 52
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14067,
+          "bbox": [
+            28,
+            5,
+            164,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 70
+        },
+        {
+          "index": 5,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/running/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13395,
+          "bbox": [
+            39,
+            5,
+            152,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 44
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/review/00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13407,
+          "bbox": [
+            33,
+            5,
+            158,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 46
+        },
+        {
+          "index": 1,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/review/01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12889,
+          "bbox": [
+            36,
+            5,
+            155,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 37
+        },
+        {
+          "index": 2,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/review/02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12791,
+          "bbox": [
+            38,
+            5,
+            154,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 32
+        },
+        {
+          "index": 3,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/review/03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12626,
+          "bbox": [
+            37,
+            5,
+            155,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 54
+        },
+        {
+          "index": 4,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/review/04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 13138,
+          "bbox": [
+            39,
+            5,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 48
+        },
+        {
+          "index": 5,
+          "file": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/frames-clean/review/05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12800,
+          "bbox": [
+            36,
+            5,
+            155,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 34
+        }
+      ]
+    }
+  ]
+}
