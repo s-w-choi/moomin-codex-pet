@@ -1,9 +1,16 @@
 {
   "ok": true,
-  "run_dir": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin",
-  "spritesheet": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/final-clean/spritesheet.webp",
-  "validation": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/final-clean/validation.json",
-  "contact_sheet": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/qa-clean/contact-sheet.png",
-  "review": "/Users/sungwon/Documents/macbooklocal/pet-runs/moomin/qa-clean/review.json",
-  "package": "/Users/sungwon/repos/moomin-codex-pet/codex/pets/moomin"
+  "spriteVersionNumber": 2,
+  "run_dir": "/Users/sungwon/.codex/pet-runs/moomin-v2",
+  "spritesheet": "/Users/sungwon/.codex/pet-runs/moomin-v2/final/spritesheet-extended.webp",
+  "validation": "/Users/sungwon/.codex/pet-runs/moomin-v2/final/validation-extended.json",
+  "chroma_despill": "/Users/sungwon/.codex/pet-runs/moomin-v2/qa/chroma-despill-extended.json",
+  "contact_sheet": "/Users/sungwon/.codex/pet-runs/moomin-v2/qa/contact-sheet-extended.png",
+  "direction_sheet": "/Users/sungwon/.codex/pet-runs/moomin-v2/qa/look-directions.png",
+  "direction_semantics": "/Users/sungwon/.codex/pet-runs/moomin-v2/qa/direction-semantics.json",
+  "blind_direction_validation": null,
+  "blind_review_resolution": null,
+  "continuity": "/Users/sungwon/.codex/pet-runs/moomin-v2/qa/look-continuity.json",
+  "review": "/Users/sungwon/.codex/pet-runs/moomin-v2/qa/review.json",
+  "package": "/Users/sungwon/.codex/pets/moomin"
 }

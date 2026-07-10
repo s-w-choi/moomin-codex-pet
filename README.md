@@ -2,6 +2,8 @@
 
 A private local Codex custom pet package built from a user-provided character reference.
 
+This repository tracks immutable release snapshots with date-stamped tags such as `20260708-v1` and `20260710-v2`.
+
 This repository is intended for personal/local use only. Do not publish, sell, package, or redistribute it as a Moomin asset unless you have permission from the Moomin rights holder.
 
 ![Contact sheet](previews/contact-sheet.png)
@@ -57,14 +59,20 @@ See [GUIDE.md](GUIDE.md) for the full install and selection steps.
 
 ## Validation
 
-The installed spritesheet was validated as:
+The current v2 release is validated as:
 
-- `1536x1872`
+- `1536x2288`
 - `RGBA`
+- `spriteVersionNumber: 2`
 - `transparent_rgb_residue_pixels: 0`
 - no validation errors or warnings
 
-See `validation/validation.json` and `validation/review.json`.
+See `validation/validation.json` and `validation/run-summary.json`.
+
+## Releases
+
+- `20260708-v1`: baseline release snapshot for the initial repo state.
+- `20260710-v2`: updated release snapshot after the v2 pet package and look-direction update.
 
 ## Rights Notice
 

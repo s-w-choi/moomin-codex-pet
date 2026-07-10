@@ -1,6 +1,7 @@
 {
   "id": "moomin",
   "displayName": "Moomin",
-  "description": "Moomin, the little white dreamer with a brave heart and a cozy, happy spirit.",
+  "description": "Moomin, our gentle friend with round ears, a soft white charm, and a cozy, whimsical spirit.",
+  "spriteVersionNumber": 2,
   "spritesheetPath": "spritesheet.webp"
 }

@@ -15,6 +15,17 @@ spritesheet.webp
 
 `validation` contains the deterministic QA outputs from the hatch-pet pipeline.
 
+## Releases and versioning
+
+Use immutable git tags and GitHub Releases for repository snapshots. The recommended naming convention is `YYYYMMDD-vN`, for example `20260708-v1` and `20260710-v2`.
+
+Release flow:
+
+1. Define the current known-good `main` snapshot as `v1`.
+2. Apply the next pet/package update in the repo.
+3. Commit the update, tag it as `v2`, and publish the second GitHub Release.
+4. Keep `main` moving; use tags to refer to frozen historical snapshots.
+
 ## Install
 
 Run:
@@ -47,8 +58,8 @@ Because the name and character likeness are protected, keep the repo private/loc
 
 The spritesheet follows the Codex custom pet atlas contract:
 
-- atlas size: `1536x1872`
-- grid: `8` columns x `9` rows
+- atlas size: `1536x2288`
+- grid: `8` columns x `11` rows
 - cell size: `192x208`
 - format: WebP with alpha
 - unused cells: fully transparent
@@ -66,10 +77,12 @@ Rows:
 | 6 | waiting | 6 |
 | 7 | running | 6 |
 | 8 | review | 6 |
+| 9 | look 000-157.5 | 8 |
+| 10 | look 180-337.5 | 8 |
 
 ## QA Notes
 
-The final pass verified:
+The current v2 final pass verified:
 
 - same pet identity across all rows
 - no copied guide marks
